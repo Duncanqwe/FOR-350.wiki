@@ -20,6 +20,8 @@ a dropper is imbedded in the malware in the code, zip file, a file that is imbed
 
 A downloader can happen at different stages
 
+***
+
 ### Root Kit
 
 Malware that conceals the existence of its code, process, resources (usually by manipulating the OS code)
