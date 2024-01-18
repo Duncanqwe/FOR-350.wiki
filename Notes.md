@@ -1,6 +1,4 @@
-# 1/18
-
-## Is Malware Analysis needed
+# Is Malware Analysis needed
 
 Antiviruses and EDRs cannot tell you all everything about malware
 * what happened before it was detected?
@@ -9,7 +7,7 @@ Antiviruses and EDRs cannot tell you all everything about malware
 > * Backdoors created
 > * Use your computer (DDOS, SPAM, etc)
 
-## Types of malware
+# Types of malware
 
 ### Downloader / Dropper
 
@@ -76,9 +74,9 @@ C2 is a rat basically
 
 shows you ads to make money
 
-## Analysis techniques
+# Analysis techniques
 
-### Static
+## Static
 
 * Inspect binary for raw data 
 > * basic static
@@ -96,7 +94,7 @@ Cons
 * Decompiled code is in assembly language
 * Does not work for complex malware that used obfuscation/packing
 
-### Dynamic
+## Dynamic
 
 * Run, Trace & Analyze process
 > * you will use a sandbox where you run the malware and see how it behaves and record it
@@ -115,5 +113,3 @@ Cons
 * Run time condition must be met precisely
 * Anti-debugging code can make it difficult
 * You will be infecting your machines
-
-# 1/22
