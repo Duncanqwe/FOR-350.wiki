@@ -1,6 +1,6 @@
 # 1/18
 
-### Is Malware Analysis needed
+## Is Malware Analysis needed
 
 Antiviruses and EDRs cannot tell you all everything about malware
 * what happened before it was detected?
