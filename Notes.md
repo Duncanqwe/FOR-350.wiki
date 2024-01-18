@@ -22,7 +22,7 @@ a dropper is imbedded in the malware in the code, zip file, a file that is imbed
 
 A downloader can happen at different stages
 
-## Root Kit
+### Root Kit
 
 Malware that conceals the existence of its code, process, resources (usually by manipulating the OS code)
 
@@ -30,7 +30,7 @@ Can Modifies task manager, in a way that when the actor runs the exe does not sh
 
 Why are rootkits..?
 
-## Worm
+### Worm
 
 Malware that can create copies of itself and infect other computers in an automated fashion
 
@@ -38,33 +38,33 @@ A virus requires human interaction while a worm does not
 
 You have a service running on your system or on the internet, you send piece of code or message and then based on the weakness it will execute the mal code it is called an exploit
 
-## Botnet
+### Botnet
 
 A malware infested network or group of computers that can take orders/instructions from the malware author and execute them
 
-## Ransomware
+### Ransomware
 
 Malware tat encrypts your files then asks the computer owner to pay a fee to decrypt them
 
-## Scareware
+### Scareware
 
 Malware that can frighten a user into buying a product they dont need
 
 "Your computer is infected with malware xyz and you need to buy this product to stop it"
 
-## Keylogger
+### Keylogger
 
 Malware that steals your key strokes
 
-# Trojan horse
+### Trojan horse
 
 Backdoor into your computer
 
-## Backdoor
+### Backdoor
 
 enables remote access computer
 
-## Hack tools aka rat
+### Hack tools aka rat
 
 Admin tools or programs that may be used by hackers to attack computer systems/networks
 
@@ -72,7 +72,7 @@ similar to botnet
 
 C2 is a rat basically
 
-## Adware
+### Adware
 
 shows you ads to make money
 
