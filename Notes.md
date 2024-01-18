@@ -9,3 +9,111 @@ Antiviruses and EDRs cannot tell you all everything about malware
 > * Backdoors created
 > * Use your computer (DDOS, SPAM, etc)
 
+## Types of malware
+
+### Downloader / Dropper
+
+This Type of Malware downloads and installs other malware
+
+A dropper and a downloader are different but are used interchangeably
+
+a dropper is imbedded in the malware in the code, zip file, a file that is imbedded in another file
+* It might be a file but it might also be a file, it may drop another payload into your systems memory
+
+A downloader can happen at different stages
+
+## Root Kit
+
+Malware that conceals the existence of its code, process, resources (usually by manipulating the OS code)
+
+Can Modifies task manager, in a way that when the actor runs the exe does not show up in task manager + more
+
+Why are rootkits..?
+
+## Worm
+
+Malware that can create copies of itself and infect other computers in an automated fashion
+
+A virus requires human interaction while a worm does not
+
+You have a service running on your system or on the internet, you send piece of code or message and then based on the weakness it will execute the mal code it is called an exploit
+
+## Botnet
+
+A malware infested network or group of computers that can take orders/instructions from the malware author and execute them
+
+## Ransomware
+
+Malware tat encrypts your files then asks the computer owner to pay a fee to decrypt them
+
+## Scareware
+
+Malware that can frighten a user into buying a product they dont need
+
+"Your computer is infected with malware xyz and you need to buy this product to stop it"
+
+## Keylogger
+
+Malware that steals your key strokes
+
+# Trojan horse
+
+Backdoor into your computer
+
+## Backdoor
+
+enables remote access computer
+
+## Hack tools aka rat
+
+Admin tools or programs that may be used by hackers to attack computer systems/networks
+
+similar to botnet
+
+C2 is a rat basically
+
+## Adware
+
+shows you ads to make money
+
+## Analysis techniques
+
+### Static
+
+* Inspect binary for raw data 
+> * basic static
+* Decompile to examine code
+> * Ida pro, geedra (they do not give you the exact code that the dev used)
+> * advanced static
+
+Pros
+
+* get an idea of basic use without running the malware
+* No risk unless there is a weakness in your OS
+
+Cons
+
+* Decompiled code is in assembly language
+* Does not work for complex malware that used obfuscation/packing
+
+### Dynamic
+
+* Run, Trace & Analyze process
+> * you will use a sandbox where you run the malware and see how it behaves and record it
+> * Basic dynamic
+* Debugger
+> * A program where you run malware through it and control it completely, complete control, start, stop, modify
+> * Advanced Dynamic
+
+Pros
+
+* Packed code can be analyzed
+* Analysis is quick than static 
+
+Cons
+
+* Run time condition must be met precisely
+* Anti-debugging code can make it difficult
+* You will be infecting your machines
+
+# 1/22
