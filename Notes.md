@@ -134,3 +134,23 @@ Cons
 * Anti-debugging code can make it difficult
 * You will be infecting your machines
 
+# PE FIles
+
+### Static Linking DLL
+has repositories but does not fit with every system and has to be tailored to each client
+
+### [Dynamic Linking DLL](https://learn.microsoft.com/en-us/troubleshoot/windows-client/deployment/dynamic-link-library)
+the system is searching for the...
+### Load time linking
+* once double click exe the system needs to know where exe is
+
+### run time linking 
+* when the threat actor or dev in the code loads a specific library `loadlibraryA`
+* `GetProcAddress` retreves the function from the library
+
+### ????
+* Reference another code and load it in memeory and parse it 
+
+# PE Tools
+* pe-bear
+* detect it easy
