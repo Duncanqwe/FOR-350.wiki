@@ -156,3 +156,65 @@ the system is searching for the...
 * detect it easy
 
 # [Malapi.io](Malapi.io)
+
+# PEStuido
+* main page
+* hash values
+* entropy: encryption
+* cpu : bit exe
+* tooling: what was used to make it
+
+file headers:
+compile date
+
+indicators:
+you can use this to identify this program
+
+Optional headers:
+
+directories:
+directories available
+
+sections:
+vertically listed
+show each section entropy value
+if the section starts with UPX that will indicate it is packed
+
+
+libraries:
+flags suspicious dlls
+
+imports flags:
+pulls all functions and flags suspicious ones
+Tell you where each of them is being pulled from
+
+Key loggers can use `GetDesktopWindow`
+
+Resources:
+shows the different languages that the application is in under the language column
+
+Strings:
+shows all strings including ones that have been flagged
+
+
+Indicators:
+
+If you see a few amount of imports it suspicious but dont be fooled
+
+packed exe:
+```
+VirtualProtect
+LoadLibrary
+GetProcAddress
+```
+
+# Packers
+
+## UPX
+```
+cd <UPX location>
+upx.exe -o <location of file you want to compress>
+```
+
+##
+
