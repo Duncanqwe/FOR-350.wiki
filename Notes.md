@@ -221,3 +221,5 @@ upx.exe -o <location of file you want to compress>
 # detect it easy
 
 file info > signatues > (search crypto) it will show crypto
+
+CLR Execution Model
