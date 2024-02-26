@@ -224,3 +224,6 @@ file info > signatues > (search crypto) it will show crypto
 
 CLR Execution Model
 
+Regshot download then fkt image > users > downloads > regshot
+
+ps C:\users\etyhan\downloads|sysinternalssuite2> notepad C:Users\ethan\Downloads\VSC\VSCMount.zip:Zone.Identifier
